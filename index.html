@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Component Demo</title>
+    <script type="module" src="./currency-converter.js"></script> 
+</head>
+<body>
+
+    <h1>Native Web Component Demo</h1>
+    
+    <currency-converter 
+        currencies='{"USD": 1.08, "GBP": 0.85, "JPY": 160.00}' 
+        target-currency="EUR">
+        
+        <span slot="title">📈 Umrechner (Ziel: Euro)</span> 
+
+    </currency-converter>
+    
+    
+</body>
+</html>
